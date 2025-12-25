@@ -1,0 +1,9 @@
+{
+	"pack": {
+		"pack-format": 75,
+		"supported_formats": [0, 75],
+		"min_format": [0, 0],
+    "max_format": [75, 0],
+    "description": "The default look and feel of Minecraft"
+	}
+}
